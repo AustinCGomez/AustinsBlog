@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=austinsblog
+POSTGRES_USER=JSSMxBVHOarcMHoRRnXWLhssJgyvEscO
+POSTGRES_PASSWORD=0YOd33vvJjOk5R7TvjLVIz2f9svQlTabVFt6ssngzksjnkyMwfDnW3XC0aEX7f39
